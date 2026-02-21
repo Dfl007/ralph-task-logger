@@ -1,3 +1,5 @@
 ﻿# Progress log
 (start nieuw project)
 2026-02-21 14:00 - Task 1 afgerond: app.js toegevoegd met argumentverwerking via process.argv.
+2026-02-21 15:21 - Task 2 afgerond: opslag van nieuwe taken in tasks.json toegevoegd via `add` CLI-commando.
+2026-02-21 15:24 - Task 3 afgerond: `list` CLI-commando toegevoegd om alle taken te tonen.
