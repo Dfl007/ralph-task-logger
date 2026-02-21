@@ -1,0 +1,3 @@
+﻿# Progress log
+(start nieuw project)
+2026-02-21 14:00 - Task 1 afgerond: app.js toegevoegd met argumentverwerking via process.argv.
